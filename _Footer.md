@@ -1,1 +1,1 @@
-/ **/ b5nn/tools \** \
+/ **/ b5nn/tools \** \\
